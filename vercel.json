@@ -1,0 +1,6 @@
+{
+  "buildCommand": "cd frontend/suplock-dapp && npm install && npm run build",
+  "outputDirectory": "frontend/suplock-dapp/.next",
+  "framework": "nextjs",
+  "installCommand": "cd frontend/suplock-dapp && npm install"
+}
